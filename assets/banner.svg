@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" fill="none">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="860" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="60%" stop-color="#111722"/>
+      <stop offset="100%" stop-color="#0D1420"/>
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3FB950"/>
+      <stop offset="45%" stop-color="#58A6FF"/>
+      <stop offset="100%" stop-color="#A371F7"/>
+    </linearGradient>
+    <radialGradient id="glow-blue" cx="78%" cy="45%" r="36%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#A371F7" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#21262D" stroke-width="0.7" stroke-opacity="0.65"/>
+    </pattern>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="858" height="218" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Card -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="860" height="220" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="860" height="220" fill="url(#grid)"/>
+    <rect x="0" y="0" width="860" height="220" fill="url(#glow-blue)"/>
+
+    <!-- Top Accent Strip -->
+    <rect x="0" y="0" width="860" height="3" fill="url(#accent-line)"/>
+
+    <!-- Right-side Network Topology Graphic -->
+    <g opacity="0.9">
+      <!-- Links -->
+      <line x1="650" y1="62" x2="732" y2="44" stroke="#30363D" stroke-width="1.5"/>
+      <line x1="650" y1="62" x2="710" y2="112" stroke="#58A6FF" stroke-width="1.5" stroke-opacity="0.55"/>
+      <line x1="732" y1="44" x2="806" y2="84" stroke="#30363D" stroke-width="1.5"/>
+      <line x1="710" y1="112" x2="806" y2="84" stroke="#A371F7" stroke-width="1.5" stroke-opacity="0.55"/>
+      <line x1="710" y1="112" x2="646" y2="164" stroke="#3FB950" stroke-width="1.5" stroke-opacity="0.55"/>
+      <line x1="710" y1="112" x2="778" y2="162" stroke="#30363D" stroke-width="1.5"/>
+      <line x1="806" y1="84" x2="778" y2="162" stroke="#30363D" stroke-width="1.5"/>
+      <line x1="646" y1="164" x2="778" y2="162" stroke="#30363D" stroke-width="1.5"/>
+
+      <!-- Rings around hub node -->
+      <circle cx="710" cy="112" r="24" stroke="#58A6FF" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3"/>
+      <circle cx="710" cy="112" r="38" stroke="#58A6FF" stroke-opacity="0.1" stroke-width="1"/>
+
+      <!-- Nodes -->
+      <circle cx="650" cy="62" r="5" fill="#161B22" stroke="#58A6FF" stroke-width="2"/>
+      <circle cx="732" cy="44" r="4.5" fill="#161B22" stroke="#8B949E" stroke-width="1.75"/>
+      <circle cx="806" cy="84" r="5.5" fill="#161B22" stroke="#A371F7" stroke-width="2"/>
+      <circle cx="646" cy="164" r="5" fill="#161B22" stroke="#3FB950" stroke-width="2"/>
+      <circle cx="778" cy="162" r="4.5" fill="#161B22" stroke="#8B949E" stroke-width="1.75"/>
+
+      <!-- Core Hub Node -->
+      <circle cx="710" cy="112" r="9" fill="#161B22" stroke="#58A6FF" stroke-width="2.5"/>
+      <circle cx="710" cy="112" r="3.5" fill="#58A6FF">
+        <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- Subtle Hardware Label -->
+      <rect x="652" y="182" width="142" height="20" rx="5" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <text x="723" y="195.5" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8B949E">
+        AX6000 &#183; ARM64 &#183; Linux
+      </text>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(36, 30)">
+      <rect x="0" y="0" width="218" height="26" rx="13" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+      <circle cx="15" cy="13" r="4" fill="#3FB950">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="27" y="17" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#C9D1D9">
+        @vinaykrofficial &#183; New Delhi
+      </text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="36" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F0F6FC" letter-spacing="-0.8">
+      Vinay Kumar
+    </text>
+
+    <!-- Role Headline -->
+    <text x="36" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#58A6FF">
+      Systems, Networking &amp; Full-Stack Builder
+    </text>
+
+    <!-- Focus Line -->
+    <text x="36" y="166" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#8B949E">
+      OpenWrt Tooling  &#183;  Go Daemons  &#183;  Kotlin Compose  &#183;  TypeScript &amp; Electron
+    </text>
+
+    <!-- Subtle Bottom Prompt -->
+    <text x="36" y="196" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#6E7681">
+      <tspan fill="#3FB950">$</tspan> building fast local-first tools for routers, mobile &amp; desktop
+    </text>
+  </g>
+
+  <!-- Card Border -->
+  <rect x="0.75" y="0.75" width="858.5" height="218.5" rx="14" stroke="#30363D" stroke-width="1.5"/>
+</svg>

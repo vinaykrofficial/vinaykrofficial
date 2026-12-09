@@ -15,6 +15,15 @@
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://github.com/vinaykrofficial/uPanel">uPanel</a> · <a href="https://vinaykrofficial.github.io/uPanel/demo/">Live Demo</a></h4>
+      <p>
+        Modern <strong>UniFi OS-inspired</strong> OpenWrt web interface for JIDU AX6000 routers — full LuCI parity across 8 tabbed hubs, timed 60s anti-lockout rollback, 3D GeoIP telemetry, and signed <code>.apk</code> packages.
+      </p>
+      <sub><code>Svelte 5</code> · <code>TypeScript</code> · <code>ubus / UCI</code> · <code>OpenWrt apk</code> · <code>Vite</code></sub>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/vinaykrofficial/netgrip-jidu-ax6000">netgrip-jidu-ax6000</a></h4>
       <p>
@@ -57,6 +66,7 @@
 ![Go](https://img.shields.io/badge/Go-161B22?style=flat-square&logo=go&logoColor=00ADD8)
 ![Kotlin](https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=A97BFF)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-161B22?style=flat-square&logo=jetpackcompose&logoColor=4285F4)
+![Svelte](https://img.shields.io/badge/Svelte-161B22?style=flat-square&logo=svelte&logoColor=FF3E00)
 ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6)
 ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![Electron](https://img.shields.io/badge/Electron-161B22?style=flat-square&logo=electron&logoColor=47848F)

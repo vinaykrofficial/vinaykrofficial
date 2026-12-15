@@ -55,6 +55,15 @@
       <sub><code>OpenWrt</code> · <code>Shell</code> · <code>Python</code> · <code>ARM64</code></sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://github.com/vinaykrofficial/Battery-Stats">Battery-Stats (BatteryTracker)</a> · <a href="https://github.com/vinaykrofficial/Battery-Stats/releases/latest">Latest APK</a></h4>
+      <p>
+        Android battery charging tracker &amp; live power monitor — logs every recharge in a calendar-backed Room database, detects active charging protocols, plots 0–100% Current/Voltage curves &amp; 24h timelines, and supports Light/Dark/AMOLED themes with in-app updates.
+      </p>
+      <sub><code>Kotlin</code> · <code>Android</code> · <code>Material 3</code> · <code>Room</code> · <code>MPAndroidChart</code></sub>
+    </td>
+  </tr>
 </table>
 
 <br />
